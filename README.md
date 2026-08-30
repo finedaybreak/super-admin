@@ -1,3 +1,5 @@
+
+
 # Super Admin
 
 [中文](./README.zh_CN.md) | English
@@ -31,3 +33,5 @@ pnpm install
 ```bash
 pnpm run start:mock
 ```
+
+This command runs `init:mock` to generate the MSW worker, then starts Vite in mock mode.
